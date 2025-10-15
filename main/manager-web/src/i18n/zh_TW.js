@@ -883,6 +883,8 @@ export default {
   'ttsModel.unnamedVoice': '未命名音色',
   'ttsModel.finishEditingFirst': '請先完成目前編輯',
   'ttsModel.selectVoiceToDelete': '請選擇要刪除的音色',
+  'ttsModel.warning': '警告',
+  'ttsModel.confirmDeleteVoice': '確定要刪除{count}個音色嗎？',
   'ttsModel.operationFailed': '操作失敗',
   'ttsModel.operationClosed': '操作已關閉',
 
@@ -1095,6 +1097,8 @@ export default {
   'voiceClone.play': '播放',
   'voiceClone.pause': '暫停',
   'voiceClone.cancel': '取消',
+  'voiceClone.warning': '警告',
+  'voiceClone.ok': '確定',
   'voiceClone.nextStep': '下一步',
   'voiceClone.prevStep': '上一步',
   'voiceClone.upload': '上傳音頻',
